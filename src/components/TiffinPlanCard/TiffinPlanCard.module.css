@@ -1,0 +1,32 @@
+.planCard{
+    border: 1px solid black;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    width: 250px;
+    background-color: rgb(212, 151, 30);
+    color: black;
+}
+
+.plans{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+.planChip{
+    border: 1px solid black;
+    padding: 5px 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: darkgrey;
+}
+
+.veg{
+    color: darkgreen;
+    font-weight: bold;
+}
+
+.nonveg{
+    color: red;
+    font-weight: bold;
+}

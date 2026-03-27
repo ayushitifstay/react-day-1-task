@@ -1,0 +1,20 @@
+.Hostel{
+    background-color: rgb(188, 202, 209);
+    color: black;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 15px;
+    margin-top: 20px;
+    justify-content: center;
+    border: 1px solid black;
+}
+.Tiffin{
+    background-color: rgb(168, 149, 149);
+    color: black;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 15px;
+    margin-top: 20px;
+    justify-content: center;
+    border: 1px solid black;
+}

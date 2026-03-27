@@ -1,0 +1,23 @@
+.pgcontainer{
+    border: 1px solid black;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    width: 250px;
+    background-color: rgb(227, 219, 170);
+    color: black;
+}
+.amenities{
+    display: flex;
+    gap: 10px;
+    margin: 10px ;
+    
+}
+.available{
+    color: burlywood;
+    font-weight: bold;
+}
+.full{
+    color: red;
+    font-weight: bold;
+}

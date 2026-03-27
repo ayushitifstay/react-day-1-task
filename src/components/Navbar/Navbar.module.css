@@ -1,0 +1,38 @@
+.Navbarcontainer{
+    background-color: rgb(244, 207, 133);
+    display: flex;
+    justify-content: space-between;
+}
+.linkcontainer ul{
+    list-style: none;
+    text-decoration: none;
+    display: flex;
+    gap: 30px;
+}
+.linkcontainer ul a{
+    text-decoration: none;
+}
+.linkcontainer ul li{
+    display: inline;
+    font-size: 20px;
+    margin-top: 15px;
+}
+.servicecontainer button{
+    border-radius: 5px;
+    height: 35px;
+    background-color: rgb(234, 207, 188);
+    color: black;
+    margin-top: 23px;
+    margin-right: 20px;
+    
+}
+.Navbarcontainer h1{
+    color: black;
+    margin-left: 20px;
+}
+.active{
+    color: red;
+}
+.link{
+    color: black;
+}
